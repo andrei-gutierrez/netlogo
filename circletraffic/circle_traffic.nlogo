@@ -435,7 +435,7 @@ num-cars
 num-cars
 1
 40
-15.0
+6.0
 1
 1
 NIL
@@ -447,7 +447,7 @@ INPUTBOX
 225
 120
 num-cars-input
-15.0
+6.0
 1
 0
 Number
@@ -461,7 +461,7 @@ car-speed
 car-speed
 0.05
 1.5
-0.5
+0.1
 0.05
 1
 NIL
@@ -473,7 +473,7 @@ INPUTBOX
 225
 190
 car-speed-input
-0.5
+0.1
 1
 0
 Number
@@ -513,7 +513,7 @@ critical-distance
 critical-distance
 1.0
 10.0
-2.5
+1.0
 0.5
 1
 NIL
@@ -525,7 +525,7 @@ INPUTBOX
 225
 330
 critical-distance-input
-2.5
+1.0
 1
 0
 Number
