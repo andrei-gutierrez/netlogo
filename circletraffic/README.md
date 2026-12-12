@@ -6,17 +6,25 @@ speed of all cars. Once a traffic jam forms, lowering the speed limit can help
 the traffic recover.
 
 ## Run the experiment
+Use Netlogo web or download from the official project:
+### Netlogo Web:
+1. Go to [NetLogo Web](https://netlogoweb.org/launch)
+2. Upload the file `circle_traffic.nlogo`
+3. Click Start with the initial values
+4. Click Setup to initialize 
+### Netlogo Desktop:
+1. Download the official [NetLogo Desktop](https://netlogoweb.org/).
+2. Install the one available for your operating system.
 
-1. Open `circle_traffic.nlogo` in NetLogo Desktop or NetLogo Web.
-2. Set **num-cars** to **7** or **10**.
-3. Click **Setup**, then click **Go**.
-4. Let the cars circulate until their speeds settle.
-5. While the model is running, slowly raise **car-speed** in small steps.
+### The simulation
+1. Click **Setup**, then click **Go**.
+2. Let the cars circulate until their speeds settle.
+3. While the model is running, slowly raise **car-speed** in small steps.
    Pause briefly after each change and watch the **Average Speed** monitor
    and **Real-Time Average Speed** plot.
-6. Continue raising the speed limit until average speed drops sharply and
+4. Continue raising the speed limit until average speed drops sharply and
    cars stop or bunch up.
-7. Lower **car-speed** gradually and give the model time to respond. Observe
+5. Lower **car-speed** gradually and give the model time to respond. Observe
    whether average speed recovers as cars begin moving again.
 
 The speed limit can be adjusted while **Go** is running; you do not need to
@@ -54,3 +62,6 @@ gradually and use the live plot to identify the transition.
 Each control has a slider and a numerical input. The model includes hooks for
 future randomness, but its runtime acceleration and deceleration currently
 include small random variations.
+
+## The Famous Real-World Ring Experiment (Sugiyama et al., 2008): 
+Physicists at Nagoya University recreated this exact setup in real life. They placed 22 cars on a 230-meter circular track and instructed drivers to maintain a steady 30 km/h. Within seconds, tiny fluctuations snowballed into a full stop-and-go jam. Lowering the target speed stabilized the gaps and eliminated the wave.
