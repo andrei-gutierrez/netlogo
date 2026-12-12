@@ -10,8 +10,6 @@ Use Netlogo web or download from the official project:
 ### Netlogo Web:
 1. Go to [NetLogo Web](https://netlogoweb.org/launch)
 2. Upload the file `circle_traffic.nlogo`
-3. Click Start with the initial values
-4. Click Setup to initialize 
 ### Netlogo Desktop:
 1. Download the official [NetLogo Desktop](https://netlogoweb.org/).
 2. Install the one available for your operating system.
